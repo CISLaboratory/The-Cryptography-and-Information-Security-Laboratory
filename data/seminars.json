@@ -262,5 +262,19 @@
         "url": "https://www.ndss-symposium.org/wp-content/uploads/2026-f394-paper.pdf"
       }
     ]
+  },
+  {
+    "slug": "algebraic-attacks-rain-aim-2026-12-03",
+    "title": "[Paper Reading] Algebraic Attacks on RAIN and AIM Using Equivalent Representations (ToSC2023)",
+    "speaker": "Zhenyu Zhao",
+    "date": "2026-12-03",
+    "year": 2026,
+    "description": "The paper constructs low-degree equivalent algebraic representations and uses them to study algebraic attacks on two-round RAIN and full-round AIM.",
+    "resources": [
+      {
+        "label": "Paper",
+        "url": "https://pure.tue.nl/ws/portalfiles/portal/315762907/ToSC2023_4_07.pdf"
+      }
+    ]
   }
 ]
