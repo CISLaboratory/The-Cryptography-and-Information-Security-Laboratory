@@ -248,5 +248,20 @@
         "url": "https://arxiv.org/abs/2003.04884"
       }
     ]
+  },
+  {
+    "slug": "attention-indirect-prompt-injection-defense-2026-12-02",
+    "title": "[Paper Reading] Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs (NDSS2026)",
+    "speaker": "Anze Sun",
+    "date": "2026-12-02",
+    "year": 2026,
+    "location": "Teaching Building, Room 317",
+    "description": "The session begins at 14:00 (Beijing time). It introduces RENNERVATE, a defense that uses attention signals from large language models to detect and mitigate indirect prompt injection.",
+    "resources": [
+      {
+        "label": "Paper",
+        "url": "https://www.ndss-symposium.org/wp-content/uploads/2026-f394-paper.pdf"
+      }
+    ]
   }
 ]
