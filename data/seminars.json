@@ -255,8 +255,7 @@
     "speaker": "Anze Sun",
     "date": "2026-12-02",
     "year": 2026,
-    "location": "Teaching Building, Room 317",
-    "description": "The session begins at 14:00 (Beijing time). It introduces RENNERVATE, a defense that uses attention signals from large language models to detect and mitigate indirect prompt injection.",
+    "description": "The session introduces RENNERVATE, a defense that uses attention signals from large language models to detect and mitigate indirect prompt injection.",
     "resources": [
       {
         "label": "Paper",
