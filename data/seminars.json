@@ -276,5 +276,19 @@
         "url": "https://pure.tue.nl/ws/portalfiles/portal/315762907/ToSC2023_4_07.pdf"
       }
     ]
+  },
+  {
+    "slug": "optimizing-implementations-linear-layers-2026-12-09",
+    "title": "[Paper Reading] Optimizing Implementations of Linear Layers (ToSC2020)",
+    "speaker": "Wenxin Yu",
+    "date": "2026-12-09",
+    "year": 2026,
+    "description": "The paper formulates linear-layer optimization under the sequential XOR (s-XOR) metric as a search for matrix decompositions over GF(2). It uses simplification rules for products of elementary matrices to build a new heuristic and compares the resulting XOR counts with those obtained by the Paar and Boyar–Peralta heuristics.",
+    "resources": [
+      {
+        "label": "Paper",
+        "url": "https://eprint.iacr.org/2020/903"
+      }
+    ]
   }
 ]
