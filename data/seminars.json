@@ -290,5 +290,31 @@
         "url": "https://eprint.iacr.org/2020/903"
       }
     ]
+  },
+  {
+    "slug": "poseidon-hash-functions-2026-12-14",
+    "title": "[Paper Reading] ZK-Friendly Hash Functions: Poseidon, Poseidon2, and Poseidon(2)b",
+    "speaker": "Wen Kong",
+    "date": "2026-12-14",
+    "year": 2026,
+    "description": "The session examines the design and structure of the Poseidon family of hash functions for zero-knowledge proof systems. It covers Poseidon, the redesigned linear layers of Poseidon2, and the adaptation to binary extension fields in Poseidon(2)b. It also briefly recaps the December 8 presentation on MiniMax’s cryptanalysis results.",
+    "resources": [
+      {
+        "label": "Poseidon (USENIX Security 2021)",
+        "url": "https://www.usenix.org/system/files/sec21-grassi.pdf"
+      },
+      {
+        "label": "Poseidon2 (AFRICACRYPT 2023)",
+        "url": "https://opencryptology.org/2023/323.pdf"
+      },
+      {
+        "label": "Poseidon(2)b (IACR CiC 2026)",
+        "url": "https://opencryptology.org/2025/1893.pdf"
+      },
+      {
+        "label": "MiniMax cryptanalysis overview",
+        "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
+      }
+    ]
   }
 ]
