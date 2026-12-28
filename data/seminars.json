@@ -316,5 +316,19 @@
         "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
       }
     ]
+  },
+  {
+    "slug": "beyond-quadratic-speedups-quantum-attacks-2026-12-28",
+    "title": "[Paper Reading] Beyond Quadratic Speedups in Quantum Attacks on Symmetric Schemes (EUROCRYPT2022)",
+    "speaker": "Yuexing Yue",
+    "date": "2026-12-28",
+    "year": 2026,
+    "description": "This session discusses quantum speedups for symmetric constructions in the classical-query model, using 2XOR-Cascade as a case study.",
+    "resources": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2110.02836"
+      }
+    ]
   }
 ]
