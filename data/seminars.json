@@ -330,5 +330,19 @@
         "url": "https://arxiv.org/abs/2110.02836"
       }
     ]
+  },
+  {
+    "slug": "addition-efficient-mds-matrices-superconcentrators-2026-12-30",
+    "title": "[Paper Reading] Addition-Efficient MDS Matrices from Superconcentrators (ASIACRYPT2026)",
+    "speaker": "Zhenyu Zhao",
+    "date": "2026-12-30",
+    "year": 2026,
+    "description": "The session examines how superconcentrators yield lower bounds on the number of additions needed to implement MDS matrices and how an exhaustive recursive search finds matrices with low addition counts.",
+    "resources": [
+      {
+        "label": "Paper",
+        "url": "https://eprint.iacr.org/2026/1973"
+      }
+    ]
   }
 ]
